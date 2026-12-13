@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>Employee Dashboard</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+table{
+width:70%;
+margin:auto;
+border-collapse:collapse;
+background:white;
+}
+
+th,td{
+border:1px solid black;
+padding:10px;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body class="employee-page">
+
+<div class="container2">
+
+<h2>Employee Details</h2>
+
+<table>
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Email</th>
+<th>Role</th>
+<th>Phone Number</th>
+</tr>
+
+<tr>
+
+<td th:text="${employee.id}"></td>
+
+<td th:text="${employee.name}"></td>
+
+<td th:text="${employee.email}"></td>
+
+<td th:text="${employee.role}"></td>
+
+<td th:text="${employee.phoneNumber}"></td>
+
+</tr>
+
+</table>
+
+<br><br>
+
+<a href="/">
+Home
+</a>
+
+<br><br>
+
+<a href="javascript:history.back()">
+Back
+</a>
+
+</div>
+<script>
+function togglePassword() {
+    let pass = document.getElementById("password");
+
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+}
+
+th,td{
+    border:1px solid black;
+    padding:10px;
+    text-align:center;
+}
+
+th{
+    background:#f2f2f2;
+}
+
+.action-btn{
+    padding:5px 10px;
+    text-decoration:none;
+    border:1px solid black;
+    border-radius:5px;
+}
+
+</style>
+
+</head>
+
+<body class="admin-page">
+<div class="container2">
+
+    <h1>Employee Details</h1>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Role</th>
+            <th>Phone Number</th>
+            <th>Update</th>
+            <th>Delete</th>
+        </tr>
+
+        <tr th:each="employee : ${employees}">
+
+            <td th:text="${employee.id}"></td>
+
+            <td th:text="${employee.name}"></td>
+
+            <td th:text="${employee.email}"></td>
+
+            <td th:text="${employee.role}"></td>
+
+            <td th:text="${employee.phoneNumber}"></td>
+
+            <td>
+                <a th:href="@{/admin/update/{id}(id=${employee.id})}"
+                   class="action-btn">
+                    Update
+                </a>
+            </td>
+
+            <td>
+				<form th:action="@{/admin/delete/{id}(id=${employee.id})}" method="post" style="display:inline;">
+				        <button type="submit" class="action-btn">Delete</button>
+				    </form>
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br><br>
+
+    <a href="/">
+        Home
+    </a>
+
+    <br><br>
+
+    <a href="javascript:history.back()">
+        Back
+    </a>
+
+</div>
+
+</body>
+</html>

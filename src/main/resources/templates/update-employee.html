@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Employee</title>
+</head>
+<body>
+
+<h2>Update Employee</h2>
+
+<form th:action="@{/admin/update/{id}(id=${employee.id})}" method="post">
+
+    <input type="text" name="name" th:value="${employee.name}">
+    <input type="text" name="email" th:value="${employee.email}">
+    <input type="text" name="role" th:value="${employee.role}">
+    <input type="text" name="phoneNumber" th:value="${employee.phoneNumber}">
+
+    <button type="submit">Update</button>
+
+</form>
+
+<br>
+
+<a href="/admin/dashboard">Back</a>
+
+</body>
+</html>

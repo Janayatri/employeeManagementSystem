@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Employee Login</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="employee-page">
+
+<div class="container">
+
+<h2>Employee Login</h2>
+
+<form action="/employee/login" method="post">
+
+<input type="email"
+       name="email"
+       placeholder="Enter Email"
+       required>
+
+<br><br>
+
+<div style="position:relative; width:270px; margin:auto;">
+
+    <input type="password"
+           id="password"
+           name="password"
+           placeholder="Enter Password"
+           required
+           style="width:80%; padding-right:40px;">
+
+    <span onclick="togglePassword()"
+          style="position:absolute; right:5px; top:10px; cursor:pointer;">
+        👁
+    </span>
+
+</div>
+
+<br><br>
+
+<button type="submit">
+Login
+</button>
+
+</form>
+
+<br>
+
+<p style="color:red;"
+   th:text="${error}">
+</p>
+
+<p>
+Don't have an account?
+<a href="/employee/register">
+Register Here
+</a>
+</p>
+
+<br>
+
+<a href="/">Home</a>
+
+<br><br>
+
+<a href="javascript:history.back()">
+Back
+</a>
+
+</div>
+<script>
+function togglePassword() {
+    let pass = document.getElementById("password");
+
+    if (pass.type === "password") {
+        pass.type = "text";
+    } else {
+        pass.type = "password";
+    }
+}
+</script>
+</body>
+</html>

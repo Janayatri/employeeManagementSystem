@@ -1,0 +1,178 @@
+/* HOME PAGE */
+
+.home-page{
+
+    margin:0;
+    padding:0;
+
+    background-image:url('/images/employee-bg.jpg');
+
+    background-size:100%,100%;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial,sans-serif;
+}
+
+
+/* ADMIN LOGIN + ADMIN DASHBOARD */
+
+.admin-page{
+
+    margin:0;
+    padding:0;
+
+    background-image:url('/images/admin-bg.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial,sans-serif;
+}
+.admin-page h1{
+    color:white;
+}
+
+/* EMPLOYEE LOGIN + REGISTER + DASHBOARD */
+
+.employee-page{
+
+    margin:0;
+    padding:0;
+
+    background-image:url('/images/dashboard-bg.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial,sans-serif;
+}
+
+
+/* COMMON */
+
+.container{
+
+    background:rgba(255,255,255,0.15);
+
+    backdrop-filter:blur(2px);
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    width:95%;
+
+    max-width:350px;
+
+    border:1px solid rgba(255,255,255,0.3);
+}
+
+.container1{
+	    background:transparent;
+	    padding:20px;
+	    border-radius:70px;
+	    text-align:center;
+	    box-shadow:0 0 15px gray;
+	    width:50%;
+		max-width:2500px;
+}
+
+.container2{
+	    background:transparent;
+	    padding:20px;
+	    border-radius:70px;
+	    text-align:center;
+	    box-shadow:0 0 15px gray;
+	    width:90%;
+		max-width:2500px;
+}
+h1{
+
+    margin-bottom:30px;
+}
+
+h2{
+
+    margin-bottom:20px;
+}
+
+button{
+
+    padding:10px 25px;
+
+    margin:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    border:none;
+
+    border-radius:5px;
+}
+
+input{
+
+    width:250px;
+
+    padding:10px;
+
+    border-radius:5px;
+
+    border:1px solid gray;
+}
+
+select{
+
+    width:270px;
+
+    padding:10px;
+
+    border-radius:5px;
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:transparent;
+}
+
+th,td{
+
+    border:1px solid black;
+
+    padding:60px;
+
+    text-align:center;
+}
+
+a{
+
+    text-decoration:yellow;
+}
